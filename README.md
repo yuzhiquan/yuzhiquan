@@ -86,7 +86,7 @@
 ## 🔀 Recent pull requests
 
 <!--START_SECTION:prs-->
-- [#2282](https://github.com/dsx-ai-factory/nvke/pull/2282) fix(e2e): reject two dsx sites that share an api endpoint · `dsx-ai-factory/nvke` · _open_
+- [#2282](https://github.com/dsx-ai-factory/nvke/pull/2282) fix(e2e): reject two dsx sites that share an api endpoint · `dsx-ai-factory/nvke` · _merged_
 - [#2137](https://github.com/kubernetes-sigs/agent-sandbox/pull/2137) docs(agents): require roadmap updates in the PR that changes a roadmap f... · `kubernetes-sigs/agent-sandbox` · _open_
 - [#140097](https://github.com/kubernetes/kubernetes/pull/140097) WIP: test/integration/dra: add gang+DRA allocation conflict reproducer · `kubernetes/kubernetes` · _closed_
 - [#2330](https://github.com/kubernetes-sigs/agent-sandbox/pull/2330) fix(warmpool): back off when replacing stuck members does not help · `kubernetes-sigs/agent-sandbox` · _open_
@@ -188,7 +188,7 @@
 <!--END_SECTION:llm-->
 
 
-<sub>Last updated: <!--START_SECTION:updated-->2026-12-24 09:04 UTC<!--END_SECTION:updated--></sub>
+<sub>Last updated: <!--START_SECTION:updated-->2026-12-24 16:41 UTC<!--END_SECTION:updated--></sub>
 
 ---
 
